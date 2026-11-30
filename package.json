@@ -5,9 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && node scripts/check-i18n.mjs && vite build && node scripts/copy-template.mjs",
+    "build": "tsc --noEmit && node scripts/check-i18n.mjs && vite build",
     "preview": "vite preview",
-    "check:template": "node scripts/check-template.mjs",
     "check:i18n": "node scripts/check-i18n.mjs",
     "upgrade": "node -e \"require('fs').rmSync('package-lock.json',{force:true})\" && npx npm-check-updates -u"
   },
